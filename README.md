@@ -5,7 +5,7 @@ This is a React project styled with Tailwind CSS. This project is for a fictiona
 ## Installation:-
 
 ```bash
-git clone
-cd
+git clone https://github.com/KarthikMudgal/FAST-REACT-PIZZA-CO.git
+cd FAST-REACT-PIZZA-CO
 npm install
 ```
